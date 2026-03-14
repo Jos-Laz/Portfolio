@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joshua Lazer D | Computer Science Student</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts: Orbitron for headings, Rajdhani for body -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Lucide icons (or use inline SVG) -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+  <!-- Sticky Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">Joshua Lazer.D</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#objective">Objective</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#tools">Tools</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Joshua Lazer D</h1>
+      <p class="hero-title">Computer Science Student | Tech Enthusiast</p>
+      <p class="hero-tagline">Building tools and learning modern technologies to create impactful applications.</p>
+      <div class="hero-buttons">
+        <a href="#" class="btn btn-primary" id="resumeBtn">Download Resume</a>
+        <a href="#projects" class="btn btn-outline">View Projects</a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="btn btn-ghost">GitHub</a>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Contact Information -->
+    <section class="section contact-section" id="contact">
+      <h2 class="section-title"><span class="section-number">01</span> Contact</h2>
+      <div class="contact-grid">
+        <a href="tel:91-7305906346" class="contact-card glass">
+          <div class="contact-icon">
+            <i data-lucide="phone"></i>
+          </div>
+          <span class="contact-label">Phone</span>
+          <span class="contact-value">91-7305906346</span>
+        </a>
+        <a href="mailto:d.joshualazer@gmail.com" class="contact-card glass">
+          <div class="contact-icon">
+            <i data-lucide="mail"></i>
+          </div>
+          <span class="contact-label">Email</span>
+          <span class="contact-value">d.joshualazer@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/yourprofile" target="_blank" rel="noopener" class="contact-card glass">
+          <div class="contact-icon">
+            <i data-lucide="linkedin"></i>
+          </div>
+          <span class="contact-label">LinkedIn</span>
+          <span class="contact-value">Connect</span>
+        </a>
+        <a href="https://github.com" target="_blank" rel="noopener" class="contact-card glass">
+          <div class="contact-icon">
+            <i data-lucide="github"></i>
+          </div>
+          <span class="contact-label">GitHub</span>
+          <span class="contact-value">Profile</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section class="section objective-section" id="objective">
+      <h2 class="section-title"><span class="section-number">02</span> Career Objective</h2>
+      <div class="objective-card glass">
+        <p class="objective-text">
+          I am a passionate Computer Science student seeking opportunities to apply my programming and web development skills to build useful, real-world applications. I enjoy learning modern technologies and turning ideas into functional software that solves problems and delights users.
+        </p>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section education-section" id="education">
+      <h2 class="section-title"><span class="section-number">03</span> Education</h2>
+      <div class="timeline">
+        <div class="timeline-item glass">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2024 – 2028</span>
+            <h3>Bachelor of Engineering in Computer Science</h3>
+            <p class="timeline-institution">Rajalakshmi Institute of Technology</p>
+            <p class="timeline-grade">CGPA: — / 10</p>
+          </div>
+        </div>
+        <div class="timeline-item glass">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <span class="timeline-year">2022 - 2024</span>
+            <h3>Higher Secondary School</h3>
+            <p class="timeline-institution">Dharam Hinduja Mat. Hr. Sec. School</p>
+            <p class="timeline-grade">Percentage: 92.6%</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills-section" id="skills">
+      <h2 class="section-title"><span class="section-number">04</span> Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card glass">
+          <span class="skill-name">HTML</span>
+          <div class="skill-bar"><div class="skill-fill" data-level="90"></div></div>
+          <span class="skill-percent">90%</span>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-name">CSS</span>
+          <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-name">JavaScript</span>
+          <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-name">Python</span>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+          <span class="skill-percent">85%</span>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-name">SQL</span>
+          <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+          <span class="skill-percent">80%</span>
+        </div>
+        <div class="skill-card glass">
+          <span class="skill-name">Data Visualization (Power BI)</span>
+          <div class="skill-bar"><div class="skill-fill" data-level="70"></div></div>
+          <span class="skill-percent">70%</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects-section" id="projects">
+      <h2 class="section-title"><span class="section-number">05</span> Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card glass">
+          <div class="project-header">
+            <i data-lucide="wallet" class="project-icon"></i>
+            <h3>Ledger Equity</h3>
+          </div>
+          <p class="project-desc">A blockchain-based micro donation platform that enables transparent, secure small-scale donations and tracks impact on-chain.</p>
+          <div class="project-tech">Blockchain, Smart Contracts, Web3</div>
+          <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+            <i data-lucide="github"></i> View on GitHub
+          </a>
+        </article>
+        <article class="project-card glass">
+          <div class="project-header">
+            <i data-lucide="leaf" class="project-icon"></i>
+            <h3>CO2 Footprint Tracker</h3>
+          </div>
+          <p class="project-desc">A website to track an individual's carbon footprint and suggest actionable steps to reduce it for a more sustainable lifestyle.</p>
+          <div class="project-tech">Web app, Data visualization</div>
+          <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+            <i data-lucide="github"></i> View on GitHub
+          </a>
+        </article>
+        <article class="project-card glass">
+          <div class="project-header">
+            <i data-lucide="globe" class="project-icon"></i>
+            <h3>Personal Portfolio</h3>
+          </div>
+          <p class="project-desc">A responsive, modern portfolio with a dark futuristic theme, glassmorphism cards, and smooth animations to showcase skills and projects.</p>
+          <div class="project-tech">HTML, CSS, JavaScript</div>
+          <a href="https://github.com" target="_blank" rel="noopener" class="project-link">
+            <i data-lucide="github"></i> View on GitHub
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Tools & Technologies -->
+    <section class="section tools-section" id="tools">
+      <h2 class="section-title"><span class="section-number">06</span> Tools & Technologies</h2>
+      <div class="tools-grid">
+        <div class="tool-card glass">
+          <i data-lucide="code-2"></i>
+          <span>VS Code</span>
+        </div>
+        <div class="tool-card glass">
+          <i data-lucide="git-branch"></i>
+          <span>GitHub</span>
+        </div>
+        <div class="tool-card glass">
+          <i data-lucide="bar-chart-3"></i>
+          <span>Power BI</span>
+        </div>
+        <div class="tool-card glass">
+          <i data-lucide="cloud"></i>
+          <span>git</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Achievements -->
+    <section class="section achievements-section" id="achievements">
+      <h2 class="section-title"><span class="section-number">07</span> Achievements</h2>
+      <ul class="achievements-list">
+        <li class="achievement-item glass">
+          <i data-lucide="award" class="achievement-icon"></i>
+          <p>Participated in IIRS Outreach Programme on Advanced Image Analysis (2026).</p>
+        </li>
+        <li class="achievement-item glass">
+          <i data-lucide="certificate" class="achievement-icon"></i>
+          <p>Earned an E-Certificate in Python 3.x Programming from SkillRack.</p>
+        </li>
+        <li class="achievement-item glass">
+          <i data-lucide="trophy" class="achievement-icon"></i>
+          <p>Actively contributed to INNOCLASH'26 International Hybrid Hackathon.</p>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-contact">
+        <a href="mailto:d.joshualazer@gmail.com"><i data-lucide="mail"></i> d.joshualazer@gmail.com</a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener"><i data-lucide="linkedin"></i> LinkedIn</a>
+        <a href="https://github.com" target="_blank" rel="noopener"><i data-lucide="github"></i> GitHub</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="year"></span> Joshua Lazer D. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    // Initialize Lucide icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>
